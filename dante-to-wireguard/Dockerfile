@@ -9,9 +9,9 @@ COPY rootfs /
 RUN apk update && \
     apk add --no-cache \
     iptables=1.8.13-r0 \
-    iproute2=7.0.0-r0 \
+    iproute2=7.3.0-r0 \
     openresolv=3.17.4-r0 \
-    wireguard-tools=1.0.20260223-r0
+    wireguard-tools=1.0.20260223-r1
 
 ENV XDG_CONFIG_HOME=/config
 
